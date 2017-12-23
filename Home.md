@@ -11,3 +11,11 @@ Explanation:
     b2      read integer, convert to base 2
       k     knock the first number off
        b10  convert to base 10
+
+Alternate version using Integral+OEIS:
+
+    [A53645]
+
+Explanation:
+
+    [A53645]    integer input, push A053645[input]
