@@ -2,7 +2,7 @@ Welcome to the code wiki!
 
 I'm using this to store code that will work in Integral once I publish it:
 
-# [Clearing the most significant bit from an integer](https://codegolf.stackexchange.com/q/148049/61563)
+### [Clearing the most significant bit from an integer](https://codegolf.stackexchange.com/q/148049/61563)
 
     b2kb10
 
