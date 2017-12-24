@@ -21,3 +21,32 @@ Explanation:
     [A53645]    integer input, push A053645[input]
 
 I'm actually not sure about this syntax. It might be `` `A53645` `` or `'A53645'`.
+
+### [Alternating bit smearing](https://codegolf.stackexchange.com/q/151537/61563)
+
+    Pn&/3_+p
+
+Explanation:
+
+    ip: P        stack: (empty)
+    ip:  n       stack: (i, -i)
+    ip:   &      stack: (i, -i, i&-i)
+    ip:    /3    stack: (i, -i, i&-i, (i&-i)/3)
+    ip:      _   stack: (i, -i, i&-i, (i&-i)/3, i)
+    ip:       +  stack: (i, -i, i&-i, (i&-i)/3, i, (i&-i)/3+i)
+    ip:        p stack: (...)
+    No implicit output; last operation was a print.
+
+Alternate, shorter, less complicated version:
+
+    ddn&/3+
+
+Explanation:
+
+    ip: d        stack: (i, i)
+    ip:  d       stack: (i, i, i)
+    ip:   n      stack: (i, i, -i)
+    ip:    &     stack: (i, i&-i)
+    ip:     /3   stack: (i, (i&-i)/3)
+    ip:       +  stack: (i+(i&-i)/3)
+    (implicit output)
